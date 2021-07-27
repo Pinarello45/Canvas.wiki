@@ -12,5 +12,8 @@ List Functions Needed
 * Behaviour In The Func
 
 List Vars/ Consts Needed
-
+playerYpos
+PlayerXpos
+PlayerXspeed
+PlayerYspeed
 
