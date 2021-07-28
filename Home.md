@@ -6,7 +6,10 @@ lose = 3 lives lost
 win = dodge till time ends
 
 What Are The Control
-wasd 
+move up= w 
+move down = s
+move left = a
+move right = d 
 
 List Functions Needed
 * Behaviour In The Func
