@@ -62,7 +62,7 @@ RIGHT_KEY LEFT_KEY DOWN_KEY UP_KEY rightKeyPreased leftKeyPreased downKeyPreased
 
 starting playing score gameRun
 
-enemies array
+enemies array (enemies hold multiple objects for array)
 
 Describe 2 relevant implications 
 
